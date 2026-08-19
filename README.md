@@ -6,9 +6,9 @@
 
 ## 받기
 
-**[여기서 내려받기](https://github.com/workchan1225/seungri-agent/releases/latest)**
+**[내려받기](https://github.com/workchan1225/seungri-agent/releases/latest/download/seungri-agent-setup.exe)**
 
-`승리 편집 에이전트_x.x.x_x64-setup.exe` 를 받아 실행하세요.
+누르면 바로 받아집니다. 받은 파일을 두 번 눌러 설치하세요.
 
 ## 처음 켤 때
 
